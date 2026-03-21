@@ -14,4 +14,6 @@ print(df["Salariu"].min())
 print(df["Salariu"].sum())
 print(df[df["Varsta"] > 26])
 
-
+df2 = pd.read_csv("angajati.csv")
+print(df2)
+print(df2[df2["Departament"] == "IT"])
