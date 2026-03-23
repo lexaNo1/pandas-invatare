@@ -26,3 +26,22 @@ print(df2.isna())
 print(df2.dropna())
 print(df2.fillna("lipsa"))
 print(df2["Salariu"].fillna(df2["Salariu"].mean()))
+
+import pandas as pd
+
+df = pd.DataFrame({
+    "nume": ["Ana", "Bogdan", "Carla", "Dan", "Elena"],
+    "oras": ["Bucuresti", "Cluj", "Bucuresti", "Iasi", "Cluj"],
+    "varsta": [25, 30, 22, 35, 28]
+})
+print(df)
+print(df["oras"].value_counts())
+print(df.sort_values("varsta"))
+print(df.sort_values("varsta", ascending=False))
+
+df2 = pd.DataFrame({
+    "oras": ["Bucuresti", "Cluj", "Iasi"],
+    "tara": ["Romania", "Romania", "Romania"]
+})
+
+print(pd.merge(df, df2, on="oras"))
